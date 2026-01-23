@@ -28,7 +28,7 @@ const mint = generateSigner(umi);
     mint,
     name: "Kaustubh NFT",
     symbol: "KNFT",
-    uri: "https://gateway.irys.xyz/13zQRa7h2ZRmRSWP8x4rz9SEpbp5jTMF77LjXpCzcp9A",
+    uri: " https://gateway.irys.xyz/6K1PU3JSn2RFWK8Zx9HnWqn6pkMPswqFLtdNp25RAejp",
     sellerFeeBasisPoints: percentAmount(5.5),
   });
 

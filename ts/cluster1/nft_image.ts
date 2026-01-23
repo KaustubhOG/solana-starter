@@ -21,7 +21,7 @@ umi.use(signerIdentity(signer));
 (async () => {
   try {
     //1. Load image
-const image = await readFile("./kaustubh.png");    //2. Convert image to generic file.
+    const image = await readFile("./generug.png"); //2. Convert image to generic file.
     const genericFile = createGenericFile(image, "kaustubh.png", {
       contentType: "image/png",
     });

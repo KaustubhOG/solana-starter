@@ -20,7 +20,7 @@ umi.use(signerIdentity(signer));
   try {
     // Your image URI from the previous step
     const image =
-      "https://gateway.irys.xyz/EsGZAVp6n1LmRfFuaa8fvw2Crny9hSDz5HU1xUhm4twK";
+      " https://gateway.irys.xyz/6K1PU3JSn2RFWK8Zx9HnWqn6pkMPswqFLtdNp25RAejp";
 
     const metadata = {
       name: "Kaustubh NFT",
